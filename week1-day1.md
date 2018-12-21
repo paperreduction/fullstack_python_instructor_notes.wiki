@@ -1,36 +1,3 @@
-## COMPUTER BASICS
-
-Computer Basics: The 4 Basic Parts of a Computer
-https://www.freecodecamp.org/videos/computer-basics-the-4-basic-parts-of-a-computer
-
-Computer Basics: More Computer Hardware
-https://www.freecodecamp.org/videos/computer-basics-more-computer-hardware
-
-Computer Basics: Chips and Moore's Law
-https://www.freecodecamp.org/videos/computer-basics-chips-and-moores-law
-
-Computer Basics: Intro to Binary Code
-https://www.freecodecamp.org/videos/computer-basics-intro-to-binary-code
-
-Computer Basics: Decoding a Binary Number
-https://www.freecodecamp.org/videos/computer-basics-decoding-a-binary-number
-
-## WORKSTATION CHECKLIST
-
-Upgrade your operating system to El Capitain: http://www.apple.com/osx/how-to-upgrade/
-
-Install Atom: https://atom.io
-  * atom-ternjs
-  * emmet e.g. div.container + tab
-  * linter
-  * linter-htmlhint
-  * linter-jshint
-  * linter-scss-lint
-
-  * Change the "Keymap for Confirming a Suggestion" to "enter" so that it doesn't conflict with emmet.
-
-Install Google Chrome: https://www.google.com/chrome/
-
 ## INTRODUCTION TO HTML
 
 HTML stands for "HyperText Markup Language". It acts as the skeleton of a web page, providing the underlying structure. HTML does not define either decorative or functional qualities of your page (like colors or animations). Instead, it uses "elements" to build up a scaffold that you can style and interact with using other languages.
@@ -57,63 +24,6 @@ There are some elements that don't require content or a closing tag. We call the
   <img src="http://www.my.image.com" alt="My Cool image">
 
 Hello World Demo
-
-## GIT
-
-Install the Xcode Command Line Tools: type [git --version] in the cli
-
-Git Immersion (put this on the board and walk through examples daily as time permits)
-http://gitimmersion.com/
-
-Line Endings
-https://stackoverflow.com/questions/3206843/how-line-ending-conversions-work-with-git-core-autocrlf-between-different-operat
-
-Carriage return line feed (CRLF)
-
-## GITHUB
-
-Create a Github account: https://github.com/signup
-
-Add a picture and your full name: https://github.com/settings/profile
-
-Create an SSH key: https://help.github.com/articles/generating-ssh-keys
-
-## INSTALL BOWER
-
-Do you need bower?
-
-bower --v
-
-If you see command not found: bower, you need to install bower with npm install -g bower.
-
-## THE COMMAND LINE
-
-A Command Line Primer for Beginners
-https://lifehacker.com/5633909/who-needs-a-mouse-learn-to-use-the-command-line-for-almost-anything
-
-change directory: cd [<directory>]
-
-list: list the contents of a directory: ls [-a] [-l] [<directory>]
-
-make directory: mkdir <directory>
-
-remove (delete a file or directory): rm <filename>, rm -rf <directory>
-
-use Mac's default program to open a file or folder: open <filename-or-directory>
-
-print working directory: Print the current directory: pwd
-
-copy (copy a file or directory to another directory): cp <filename> <directory-it-should-be-copied-to>, cp -R <directory> <directory-it-should-be-copied-to>
-
-open current working directory with Atom: atom .
-
-create a blank file if it doesn't exist: touch <filename>
-
-Run this command in Terminal.app to show hidden files in Finder:: defaults write com.apple.finder AppleShowAllFiles YES
-
-To list all files (even hidden ones): ls -a
-
-## BACK TO HTML
 
 Web browsers implement what's called the Document Object Model as the basis
 for interpreting content (HTML, XML, SVG).
